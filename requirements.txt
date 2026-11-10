@@ -1,0 +1,4 @@
+jupyterlab
+jupysql
+pandas
+matplotlib
