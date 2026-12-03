@@ -1,0 +1,46 @@
+rank_id,game_id,rank_name,rank_order
+1,1,Iron,1
+2,1,Bronze,2
+3,1,Silver,3
+4,1,Gold,4
+5,1,Platinum,5
+6,1,Diamond,6
+7,1,Ascendant,7
+8,1,Immortal,8
+9,1,Radiant,9
+10,2,Iron,1
+11,2,Bronze,2
+12,2,Silver,3
+13,2,Gold,4
+14,2,Platinum,5
+15,2,Emerald,6
+16,2,Diamond,7
+17,2,Master,8
+18,2,Grandmaster,9
+19,2,Challenger,10
+20,3,Bronze,1
+21,3,Silver,2
+22,3,Gold,3
+23,3,Platinum,4
+24,3,Diamond,5
+25,3,Champion,6
+26,3,Grand Champion,7
+27,3,Supersonic Legend,8
+28,4,Bronze,1
+29,4,Silver,2
+30,4,Gold,3
+31,4,Platinum,4
+32,4,Diamond,5
+33,4,Master,6
+34,4,Grandmaster,7
+35,4,Champion,8
+36,4,Top 500,9
+37,5,Rookie,1
+38,5,Bronze,2
+39,5,Silver,3
+40,5,Gold,4
+41,5,Platinum,5
+42,5,Diamond,6
+43,5,Master,7
+44,5,Apex Predator,8
+45,6,Unranked,1
