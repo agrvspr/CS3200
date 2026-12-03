@@ -1,0 +1,1 @@
+import dump from the table setup and run it in mysql to get the table with data inside
